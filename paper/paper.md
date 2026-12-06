@@ -1,5 +1,5 @@
 ---
-title: 'NormLex: Unit tests for law'
+title: 'NormLex: An Open Specification for Encoding Legal Norms as Testable Assertions'
 doi: 10.5281/zenodo.24903461
 authors:
   - name: Ahmed Allem
