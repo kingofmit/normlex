@@ -1,0 +1,22 @@
+{
+  "name": "@normlex/stdlib",
+  "version": "0.1.0",
+  "description": "Standard library of common legal norm patterns for NormLex",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch"
+  },
+  "dependencies": {
+    "@normlex/core": "workspace:*"
+  },
+  "license": "MIT",
+  "author": "Ahmed Allem <allem.ahmed@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kingofmit/normlex.git",
+    "directory": "packages/stdlib"
+  }
+}
