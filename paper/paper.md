@@ -1,5 +1,6 @@
 ---
 title: 'NormLex: Unit tests for law'
+doi: 10.5281/zenodo.24903461
 authors:
   - name: Ahmed Allem
     orcid: 0009-0003-4937-5858

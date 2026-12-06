@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/org/normlex"><img src="https://img.shields.io/npm/v/@normlex/core?label=npm&color=cb3837" alt="npm" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24903461"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24903461.svg" alt="DOI" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License" /></a>
   <img src="https://img.shields.io/badge/typescript-strict-blue" alt="TypeScript" />
 </p>
