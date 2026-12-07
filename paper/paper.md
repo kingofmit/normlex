@@ -11,7 +11,6 @@ authors:
 affiliations:
   - name: Stanford University
     index: 1
-    index: 2
 date: 06 December 2026
 journal: Journal of Legal Engineering & Technology
 volume: 1
